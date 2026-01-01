@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Roihanul Falakil Amin</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0f1f;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: #111827;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    header {
+      background: linear-gradient(135deg, #020617, #1f2937);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      border-bottom: 1px solid #374151;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+    }
+
+    .info h1 { font-size: 1.7rem; }
+    .info p { font-size: 0.9rem; color: #94a3b8; }
+
+    .content { display: flex; flex-wrap: wrap; }
+
+    aside {
+      flex: 1 1 30%;
+      background: #0f172a;
+      padding: 1.7rem;
+      border-right: 1px solid #1f2937;
+    }
+
+    aside h4 {
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      color: #6b7280;
+      text-transform: uppercase;
+    }
+
+    aside p, aside li {
+      font-size: 0.85rem;
+      color: #cdd5e1;
+    }
+
+    ul { padding-left: 1.3rem; margin-top: 0.5rem; }
+    li { margin: 0.4rem 0; }
+
+    main {
+      flex: 1 1 70%;
+      padding: 2rem;
+    }
+
+    h2, h3 {
+      color: #38bdf8;
+      margin-bottom: 0.6rem;
+    }
+
+    .exp, .edu { margin-bottom: 1rem; }
+
+    .time {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      margin-right: 0.5rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #fff;
+      background: #3b82f6;
+    }
+
+    .green { background: #25D366; }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.75rem;
+      color: #64748b;
+      border-top: 1px solid #1f2937;
+      background: #0f172a;
+    }
+
+    @media(max-width: 768px) {
+      .content { flex-direction: column; }
+      aside { border-right: none; border-bottom: 1px solid #1f2937; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <img src="avatar.jpg" alt="Foto Profil" class="profile-pic">
+  <div class="info">
+    <h1>Roihanul Falakil Amin</h1>
+    <p>Information Technology Graduate</p>
+    <p>Depok, Indonesia</p>
+  </div>
+</header>
+
+<div class="content">
+
+<aside>
+  <h4>Kontak</h4>
+  <p>Email: <a href="mailto:Roihanul06@gmail.com">Roihanul06@gmail.com</a></p>
+  <p>WhatsApp: <a href="https://wa.me/6285960250219">+62 859-6025-0219</a></p>
+
+  <h4>Keahlian Teknis</h4>
+  <ul>
+    <li>Analisis data menggunakan Microsoft Excel</li>
+    <li>Administrasi operasional</li>
+    <li>Pengambilan keputusan berbasis data</li>
+    <li>Dasar pemrograman PHP (Web)</li>
+    <li>Pengujian & debugging website</li>
+    <li>Koordinasi tugas skala kecil</li>
+    <li>Komunikasi & pelayanan pelanggan</li>
+  </ul>
+
+  <h4>Soft Skills</h4>
+  <ul>
+    <li>Adaptif & kerja tim</li>
+    <li>Disiplin & komunikatif</li>
+    <li>Problem solving</li>
+    <li>Teliti & manajemen waktu</li>
+  </ul>
+</aside>
+
+<main>
+
+<section>
+  <h2>Profil Singkat</h2>
+  <p>
+    Lulusan S1 Teknologi Informasi dari Universitas Bina Sarana Informatika dengan IPK 3.30.
+    Memiliki pengalaman di bidang analisis data, sistem informasi, dan operasional lapangan.
+    Berpengalaman sebagai Koordinator IT (PKL), freelance asisten penelitian akademik,
+    serta aktif dalam operasional usaha dan layanan berbasis aplikasi.
+    Siap berkembang di bidang administrasi data, operasional, maupun IT support.
+  </p>
+</section>
+
+<section>
+  <h3>Pendidikan</h3>
+  <div class="edu">
+    <p><b>S1 Teknologi Informasi – Universitas Bina Sarana Informatika</b></p>
+    <p class="time">2020 – 2024</p>
+  </div>
+</section>
+
+<section>
+  <h3>Pengalaman Kerja</h3>
+
+    <div class="exp">
+    <p><b>Koordinator IT (PKL) – Setara Institute</b></p>
+    <p class="time">Agustus – Desember 2023</p>
+    <ul>
+      <li>Riset dan validasi data lintas provinsi</li>
+      <li>Pengolahan data menggunakan Microsoft Excel</li>
+      <li>Debugging dan pemeliharaan website</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <p><b>Freelance Asisten Penelitian Akademik</b></p>
+    <p class="time">2025 – 2026</p>
+    <ul>
+      <li>Membantu pengolahan data skripsi mahasiswa menggunakan Microsoft Excel dan SPSS</li>
+      <li>Menyusun tabel dan ringkasan hasil analisis</li>
+      <li>Bekerja berdasarkan target dan deadline</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <p><b>Asisten Penjualan & Operasional – Usaha Keluarga (Dagang Sate)</b></p>
+    <p class="time">2025 – 2026</p>
+    <ul>
+      <li>Membantu proses penjualan</li>
+      <li>Pelayanan pelanggan dan pengelolaan operasional</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <p><b>Driver Mitra – ShopeeFood</b></p>
+    <p class="time">2025 – 2026</p>
+    <ul>
+      <li>Mengantarkan pesanan sesuai standar layanan</li>
+      <li>Menggunakan aplikasi digital untuk operasional</li>
+      <li>Menjaga komunikasi dengan pelanggan dan merchant</li>
+    </ul>
+  </div>
+
+</section>
+
+<section>
+  <h3>Sertifikasi</h3>
+  <ul>
+    <li>BNSP – Analis Program Pengembang Perangkat Lunak (2023)
+                   <a href="analisis_program.pdf" target="_blank" class="btn blue" style="padding:4px 10px;font-size:0.75rem;">Buka Sertifikat</a></li>
+    <li>BNSP – Network Administrator Madya (2024)
+                   <a href="Sertif_madya.pdf" target="_blank" class="btn blue" style="padding:4px 10px;font-size:0.75rem;">Buka Sertifikat</a></li>
+    <li>TOEFL Score 427 – UBSI</li>
+  </ul>
+</section>
+
+        <section>
+          <h3>Link Portfolio</h3>
+          <p>
+            <a href="https://github.com/roihanul06" target="_blank" class="btn blue">GitHub</a>
+            <a href="https://linkedin.com/in/roihanul-falakil-amin-209721285" target="_blank" class="btn blue">LinkedIn</a>
+          </p>
+        </section>
+
+<a href="mailto:Roihanul06@gmail.com" class="btn">Kirim Email</a>
+<a href="https://wa.me/6285960250219" class="btn green">WhatsApp</a>
+
+</main>
+</div>
+
+<footer>
+  Terakhir diperbarui: <span id="date"></span>
+</footer>
+
+</div>
+
+<script>
+  document.getElementById("date").textContent =
+    new Date().toLocaleDateString("id-ID");
+</script>
+
+</body>
+</html>
